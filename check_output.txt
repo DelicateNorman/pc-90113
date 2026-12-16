@@ -1,0 +1,18 @@
+$ python3 -ISB cutoff.py
+Q 1 independent sets 3
+Q 2 independent sets 7
+Q 3 independent sets 35
+Q 4 independent sets 743
+Q 5 independent sets 254475
+Q5 at 5/11, strict 26145951215309337500/101864981998199248971 inclusive 65017443580643717900/101864981998199248971
+Q 3 ordered half pairs 49 cutoff implications 8
+Q 4 ordered half pairs 1225 cutoff implications 360
+Q 5 ordered half pairs 552049 cutoff implications 115916
+$ python3 -ISB geometry.py
+d, subsets, small cases, large cases: 2 4 0 0
+d, subsets, small cases, large cases: 3 16 0 16
+d, subsets, small cases, large cases: 4 256 0 368
+d, subsets, small cases, large cases: 5 65536 158720 236032
+$ python3 -ISB channel.py
+126 exact star tests passed
+40 overlapping-star reference measures; rejected 4 wrong powers
